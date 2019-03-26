@@ -1,3 +1,7 @@
+### 16 March, 2019
+
+* **Company search** [2490be0](https://github.com/dotterbear/service-search-ui/commit/2490be0) - add link to company in item and search by company
+
 ### 27 February, 2019
 
 * **Sorting by title and timestamp** [#9eea998](https://github.com/dotterbear/service-search-ui/commit/9eea998) [#967146a](https://github.com/dotterbear/service-search-ui/commit/967146a) - enable sorting by title and timestamp (create date) by asc or desc. 
